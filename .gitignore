@@ -1,0 +1,11 @@
+bin/
+obj/
+dist/
+dist-*/
+release/
+.vs/
+*.user
+*.log
+*-report.json
+EdgeProfile/
+*.zip
